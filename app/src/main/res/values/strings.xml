@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Nitte Radio</string>
+    <string name="notification_channel_name">Radio Playback</string>
+    <string name="notification_channel_description">Media playback controls for Nitte Radio</string>
+</resources>
